@@ -153,11 +153,11 @@ export default function Home() {
                       <p className="muted">{s.modalidad}</p>
                     </div>
                   </div>
-                  {s.precio !== null && <p className="price">{precio(s.precio)} <small>{s.detalle}</small></p>}
+                  <p className="price">{precio(s.precio)} <small>{s.detalle}</small></p>
                   <ul className="ticks">
                     {s.puntos.map((p) => <li key={p}>{p}</li>)}
                   </ul>
-                  <a href={s.link} target="_blank" rel="noopener" className="btn block">Reservar sesión →</a>
+                  <a href={`/reservar/${s.id}`} rel="nofollow" className="btn block">Reservar sesión →</a>
                   <p className="muted small center">{sesiones.nota}</p>
                 </article>
               ))}

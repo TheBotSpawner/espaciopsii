@@ -1,11 +1,11 @@
 // Todo el contenido editable del sitio vive acá.
 // Para cambiar precios, textos, preguntas o links, editá solo este archivo.
 
-// WhatsApp de Gabriela (+54 9 11 3167-4104). Los botones "Reservar" abren un chat con el mensaje indicado.
+// WhatsApp de Gabriela (+54 9 11 3167-4104).
+// Flujo de reserva: botón "Reservar" -> pago en Mercado Pago -> /gracias -> WhatsApp.
 const WHATSAPP = "5491131674104";
-const whatsapp = (mensaje: string) =>
+export const whatsapp = (mensaje: string) =>
   `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
-const RESERVAR = whatsapp("Hola Gabriela, quisiera reservar una sesión.");
 
 export const site = {
   nombre: "Gabriela Melman",
@@ -43,22 +43,24 @@ export const site = {
 
   sesiones: {
     titulo: "Reservá tu Sesión",
-    nota: "Pagos por transferencia / Mercado Pago. Cupos limitados.",
+    nota: "Pago seguro con Mercado Pago. Después coordinamos el turno por WhatsApp.",
+    // `id` es la URL del botón (/reservar/<id>) y lo que se ve en Mercado Pago. `precio` es lo que se cobra.
     items: [
       {
+        id: "individual",
         icono: "individual",
         titulo: "Sesión individual",
         modalidad: "Online o presencial",
-        precio: 60000 as number | null, // null = no mostrar precio
+        precio: 60000,
         detalle: "por sesión",
         puntos: [
           "Un espacio cuidado para hablar de vos con libertad y sin juicios.",
           "Un acompañamiento pensado para vos y lo que estás atravesando.",
           "Turno confirmado al realizar la reserva.",
         ],
-        link: whatsapp("Hola Gabriela, quisiera reservar una sesión individual."),
       },
       {
+        id: "pareja",
         icono: "pareja",
         titulo: "Sesión de pareja",
         modalidad: "Online o presencial",
@@ -69,7 +71,6 @@ export const site = {
           "Un espacio cuidado para pensar lo que está pasando entre ustedes.",
           "Turno confirmado al realizar la reserva.",
         ],
-        link: whatsapp("Hola Gabriela, quisiera reservar una sesión de pareja."),
       },
     ],
   },
@@ -107,7 +108,8 @@ export const site = {
     items: [
       {
         pregunta: "¿Cómo se confirma el turno?",
-        respuesta: "Al completar la reserva y el pago, el turno queda confirmado.",
+        respuesta:
+          "Elegís tu sesión y la abonás con Mercado Pago. Una vez acreditado el pago, me escribís por WhatsApp y coordinamos juntos el día y horario.",
       },
       {
         pregunta: "¿Cómo es una primera sesión?",

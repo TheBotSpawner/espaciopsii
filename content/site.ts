@@ -51,7 +51,7 @@ export const site = {
         icono: "individual",
         titulo: "Sesión individual",
         modalidad: "Online o presencial",
-        precio: 60000,
+        precio: 100, // TODO: PRUEBA de Mercado Pago, volver a 60000
         detalle: "por sesión",
         puntos: [
           "Un espacio cuidado para hablar de vos con libertad y sin juicios.",

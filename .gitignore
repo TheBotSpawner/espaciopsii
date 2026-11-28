@@ -1,0 +1,9 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
+# Referencias pesadas del sitio viejo (backup con base de datos, video original)
+assets-references/Website Assets/Backup Espacio Psii/
+assets-references/Website Assets/*.MOV

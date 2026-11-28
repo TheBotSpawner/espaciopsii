@@ -62,7 +62,7 @@ export const site = {
         icono: "pareja",
         titulo: "Sesión de pareja",
         modalidad: "Online o presencial",
-        precio: null, // como en el sitio anterior: sin precio publicado
+        precio: 75000,
         detalle: "por sesión",
         puntos: [
           "Herramientas para dialogar, comprender(se) y conectar mejor.",

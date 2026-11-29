@@ -12,7 +12,7 @@ export const site = {
   titulo: "Gabriela Melman – Sexología estés donde estés",
   descripcion:
     "Lic. Gabriela Melman, psicóloga y sexóloga (MN 71.920). Atención online y presencial en psicología y sexología, estés donde estés.",
-  url: "https://espaciopsii.com",
+  url: "https://www.psigabrielamelman.com",
   lema: "Sexología estés donde estés",
 
   hero: {
